@@ -1,7 +1,7 @@
-@use "~/src/themes/spacings" as spacings;
-@use "~/src/themes/palette" as palette;
-@use "~/src/themes/picture-widths" as picture-widths;
-@use "~/src/themes/breakpoints" as breakpoints;
+@use "../spacings" as spacings;
+@use "../palette" as palette;
+@use "../picture-widths" as picture-widths;
+@use "../breakpoints" as breakpoints;
 
 .DividingLine {
   width: 100%;

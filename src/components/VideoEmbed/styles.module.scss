@@ -1,8 +1,8 @@
-@use "~/src/themes/spacings" as spacings;
-@use "~/src/themes/palette" as palette;
-@use "~/src/themes/picture-widths" as picture-widths;
-@use "~/src/themes/breakpoints" as breakpoints;
-@use "~/src/themes/font-sizes" as font-sizes;
+@use "../../themes/spacings" as spacings;
+@use "../../themes/palette" as palette;
+@use "../../themes/picture-widths" as picture-widths;
+@use "../../themes/breakpoints" as breakpoints;
+@use "../../themes/font-sizes" as font-sizes;
 
 .VideoEmbed {
   margin: 0 auto;
