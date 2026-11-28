@@ -1,7 +1,7 @@
-@use "~/src/themes/spacings" as spacings;
-@use "~/src/themes/picture-widths" as picture-widths;
-@use "~/src/themes/breakpoints" as breakpoints;
-@use "~/src/themes/palette" as palette;
+@use "../../../themes/spacings" as spacings;
+@use "../../../themes/picture-widths" as picture-widths;
+@use "../../../themes/breakpoints" as breakpoints;
+@use "../../../themes/palette" as palette;
 
 .blogsPage {
   display: flex;
