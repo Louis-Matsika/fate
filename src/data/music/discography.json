@@ -1,5 +1,24 @@
 [
   {
+    "id": "merrychristmas",
+    "title": "Merry Christmas!",
+    "releaseDate": "2026-12-25",
+    "links": [
+      {
+        "platform": "soundcloud",
+        "link": "https://soundcloud.com/saisfate/sets/merry-christmas"
+      },
+      {
+        "platform": "spotify",
+        "link": "https://open.spotify.com/album/5XEh2hFSy2KSecOetSiM3z?si=AJC9jmn5S5qld9c54BJRwg"
+      },
+      {
+        "platform": "youtube",
+        "link": "https://youtube.com/playlist?list=OLAK5uy_lSnHCkjVYh2kHOPQMaZ-BnOK6xyALVGI0&si=og4Wuk8ZUXuSfv7H"
+      }
+    ]
+  },
+  {
     "id": "fabl",
     "title": "FABL",
     "links": [
